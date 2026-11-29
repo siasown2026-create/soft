@@ -1,7 +1,7 @@
 以太内核 2.11.30（构建 20261129.02）
 
-下载地址  https://web.ugreen.cloud/web/#/share/020e8418d7944ce0b5f9b5f45b4fea85
-提取码  KKP6
+下载地址  https://web.ugreen.cloud/web/#/share/f4a84ec7c82145afa4f5313e5215a8f4
+提取码  3SQS
 
 此地址用于首次安装。安装后在软件中点「检查更新」即可。
 下载地址过期时重新打开本页，可获取最新地址。
